@@ -52,7 +52,7 @@ public class CargadorDatos implements CommandLineRunner {
         p.setPrecio(new BigDecimal(precio));
         p.setDescuento(descuento);
         p.setEnOferta(enOferta);
-        p.setImagenUrl("https://picsum.photos/seed/" + foto + "/600/400");
+        p.setImagenUrl("/img/" + foto + ".jpg");
         return p;
     }
 }
